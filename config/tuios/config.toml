@@ -145,6 +145,7 @@ shared_borders = true
 hide_window_buttons = true
 calm = false
 host_title = "{title} · {session}"
+link_label = "off"
 
 [appearance.sidebar.left]
 enabled = true
