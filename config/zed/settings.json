@@ -37,6 +37,7 @@
   "base_keymap": "JetBrains",
   "buffer_font_family": "JetBrains Mono",
   "buffer_font_size": 18.0,
+  "diff_view_style": "unified",
   "ui_font_family": ".SystemUIFont",
   "ui_font_size": 16,
   "vim_mode": false,
