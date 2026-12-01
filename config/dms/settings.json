@@ -487,7 +487,7 @@
     }
   },
   "frameMode": "separate",
-  "configVersion": 49,
+  "configVersion": 50,
   "barInsetPaddingSyncAll": false,
   "focusRingWidth": 1.5,
   "updaterIntervalSeconds": 0,
