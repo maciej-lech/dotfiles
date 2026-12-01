@@ -1,4 +1,4 @@
-// DMS Window Rules - Managed by Dux Shell
+// DMS Window Rules - Managed by Dux Modular Shell
 // Do not edit manually - changes may be overwritten
 
 // @id=wr_1771865679388045052 @name=com.mitchellh.ghostty
@@ -72,6 +72,12 @@ window-rule {
     match app-id="^com.gabm.satty$"
     open-maximized true
     open-focused true
+}
+
+// @id=wr_1796126288951832141 @name=Paseo
+window-rule {
+    match app-id="^Paseo$"
+    open-maximized true
 }
 
 // @id=dms-window-opaque @name=DMS Window Opaque
