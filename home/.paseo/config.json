@@ -51,6 +51,14 @@
   "app": {
     "baseUrl": "https://app.paseo.sh"
   },
+  "pluginsEnabled": true,
+  "plugins": {
+    "worktrunk": {
+      "source": "directory",
+      "path": ".local/share/paseo/plugins/worktrunk",
+      "enabled": true
+    }
+  },
   "agents": {
     "providers": {
       "pi": {
