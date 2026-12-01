@@ -1,0 +1,6 @@
+{
+  "id": "custom-look",
+  "name": "Custom look",
+  "description": "CSS tweaks for the Paseo desktop and web app, such as tighter sidebar spacing.",
+  "requirements": { "paseo": ">=0.17.0" }
+}

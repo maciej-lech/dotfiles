@@ -57,6 +57,11 @@
       "source": "directory",
       "path": ".local/share/paseo/plugins/worktrunk",
       "enabled": true
+    },
+    "custom-look": {
+      "source": "directory",
+      "path": ".local/share/paseo/plugins/custom-look",
+      "enabled": true
     }
   },
   "agents": {
