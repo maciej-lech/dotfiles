@@ -132,5 +132,5 @@
       "terminalScrollbarHover": "#C2CAD8"
     }
   },
-  "css": ".chat-markdown { font-family: var(--font-composer, var(--font-sans)) !important; font-size: var(--font-size-prompt, var(--text-sm)) !important; }\n"
+  "css": ".chat-markdown { font-family: var(--font-composer, var(--font-sans)) !important; font-size: var(--font-size-prompt, var(--text-sm)) !important; }\n[data-testid=\"sidebar-row-folder\"] { padding-block: 0.125rem !important; }\n[data-testid=\"sidebar-row-folder\"] .mt-1 { margin-top: 0 !important; }\n[data-testid=\"sidebar-row-slim\"] { height: 1.75rem !important; }\nbutton[data-sidebar-row][aria-expanded] { height: 1.75rem !important; }\nli[data-thread-item] { padding-block: 0 !important; margin-block: 0 !important; }"
 }
