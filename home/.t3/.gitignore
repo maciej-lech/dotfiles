@@ -1,0 +1,9 @@
+# Allowlist - only the entries below are tracked.
+/*
+!/.gitignore
+!/userdata/
+/userdata/*
+!/userdata/client-settings.json
+!/userdata/keybindings.json
+!/userdata/settings.json
+!/userdata/themes/

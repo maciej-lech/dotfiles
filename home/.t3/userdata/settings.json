@@ -1,0 +1,34 @@
+{
+  "providerModelPreferences": {
+    "claudeAgent": {
+      "hiddenModels": [
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-opus-4-7",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-fable-5",
+        "claude-sonnet-5",
+        "claude-fable-5-1"
+      ],
+      "modelOrder": []
+    }
+  },
+  "worktreesDirectory": "./.worktrees",
+  "defaultRuntimeMode": "auto",
+  "projectSettingsFolded": true,
+  "idleCompaction": "onReturn",
+  "defaultTheme": "nord",
+  "defaultThemeSetAt": "2026-11-30T16:23:42.794Z",
+  "addProjectBaseDirectory": "~/Workspace",
+  "ghqCloneLayout": true,
+  "branchNamingMode": "semantic",
+  "providerInstances": {
+    "antigravity": {
+      "driver": "antigravity",
+      "enabled": true
+    }
+  }
+}
