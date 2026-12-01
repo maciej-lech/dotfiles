@@ -127,6 +127,7 @@ theme = "nord"
 dock_pill_caps = false
 dock_mode_icon_tiling = ""
 dock_compact = true
+dock_workspace_tab_format = "{label}"
 scroll_column_max = 100
 scroll_column_width = 50
 scroll_column_presets = [50, 67, 100]
