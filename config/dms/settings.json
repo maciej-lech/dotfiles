@@ -672,5 +672,9 @@
   ],
   "lockScreenShowPowerActions": true,
   "motionDuration": 0,
-  "controlCenterColumns": 8
+  "controlCenterColumns": 8,
+  "batteryPopoutDevicesLayout": "grid",
+  "batteryPopoutPowerStyle": "buttons",
+  "batteryPopoutDetailsLayout": "grid",
+  "batteryPopoutStyle": "line"
 }
