@@ -80,6 +80,13 @@ window-rule {
     open-maximized true
 }
 
+// @id=wr_1796212424434812003 @name=com.t3tools.T3Code
+window-rule {
+    match app-id="^com.t3tools.T3Code$"
+    open-maximized true
+    open-focused true
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
