@@ -676,5 +676,10 @@
   "batteryPopoutDevicesLayout": "grid",
   "batteryPopoutPowerStyle": "buttons",
   "batteryPopoutDetailsLayout": "grid",
-  "batteryPopoutStyle": "line"
+  "batteryPopoutStyle": "line",
+  "batteryPopoutDetails": [
+    "health",
+    "capacity",
+    "power"
+  ]
 }
