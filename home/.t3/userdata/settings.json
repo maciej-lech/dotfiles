@@ -66,5 +66,8 @@
       "driver": "codex",
       "enabled": false
     }
+  },
+  "offeredSourceControlProviders": {
+    "gitlab": true
   }
 }
