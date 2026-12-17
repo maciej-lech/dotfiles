@@ -1,1 +1,1 @@
-../../home/.pi/agent/AGENTS.md
+../../home/.agents/AGENTS.md
