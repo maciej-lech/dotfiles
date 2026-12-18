@@ -1,8 +1,10 @@
 # Allowlist - only the entries below are tracked.
 /*
 !/.gitignore
+!/.stow-no-folding
 !/userdata/
 /userdata/*
+!/userdata/.stow-no-folding
 !/userdata/client-settings.json
 !/userdata/keybindings.json
 !/userdata/settings.json
