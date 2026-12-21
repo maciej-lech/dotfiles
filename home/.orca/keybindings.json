@@ -6,6 +6,8 @@
     "linux": {
       "tab.previousAllTypes": ["Mod+Shift+BracketLeft", "Alt+ArrowLeft"],
       "tab.nextAllTypes": ["Mod+Shift+BracketRight", "Alt+ArrowRight"],
+      "worktree.navigateUp": ["Mod+Shift+ArrowUp", "Alt+ArrowUp"],
+      "worktree.navigateDown": ["Mod+Shift+ArrowDown", "Alt+ArrowDown"],
       "botItem.back": null
     },
     "win32": {}
