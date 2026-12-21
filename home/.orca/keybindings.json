@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "keybindings": {},
+  "platforms": {
+    "darwin": {},
+    "linux": {
+      "tab.previousAllTypes": ["Mod+Shift+BracketLeft", "Alt+ArrowLeft"],
+      "tab.nextAllTypes": ["Mod+Shift+BracketRight", "Alt+ArrowRight"],
+      "botItem.back": null
+    },
+    "win32": {}
+  }
+}
