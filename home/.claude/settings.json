@@ -17,8 +17,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
-  "autoCompactWindow": 400000,
   "hooks": {
     "SessionStart": [
       {
@@ -388,8 +386,12 @@
     },
     "claude-fable-5-2": {
       "effortLevel": "xhigh"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "high"
     }
   },
+  "autoCompactWindow": 400000,
   "tui": "fullscreen",
   "voice": {
     "enabled": true,
