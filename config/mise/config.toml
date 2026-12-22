@@ -8,3 +8,5 @@ claude-code = "latest"
 "github:Dicklesworthstone/destructive_command_guard" = "latest"
 opencode = "latest"
 pi = "latest"
+# tokenizers 1.0 breaks memsearch 0.4.30; drop the pin once fixed: https://github.com/zilliztech/memsearch/issues/952
+"pypi:memsearch" = { version = "latest", extras = "onnx", with = ["tokenizers<1"] }
