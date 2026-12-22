@@ -5,6 +5,7 @@ minimum_release_age = "24h"
 [tools]
 antigravity-cli = "latest"
 claude-code = "latest"
+codex = "latest"
 "github:Dicklesworthstone/destructive_command_guard" = "latest"
 opencode = "latest"
 pi = "latest"
