@@ -1,0 +1,2 @@
+# Drops project and hook trust entries, which contain private local paths
+home/.codex/config.toml filter=codex-config

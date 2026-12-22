@@ -87,3 +87,7 @@
     prune = true
 [init]
     defaultBranch = master
+[filter "codex-config"]
+    clean = "awk '/^[[:space:]]*\\[/ { skip = /^[[:space:]]*\\[(projects|hooks\\.state)[].]/ } skip { next } /^[[:space:]]*$/ { blank = blank $0 ORS; next } { printf \"%s%s\", blank, $0 ORS; blank = \"\" }'"
+    smudge = cat
+    required = true

@@ -1,0 +1,6 @@
+# Allowlist - only the entries below are tracked.
+/*
+!/.gitignore
+!/.stow-no-folding
+!/AGENTS.md
+!/config.toml
