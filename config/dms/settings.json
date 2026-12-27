@@ -25,6 +25,7 @@
       "spacing": 4,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -487,7 +488,7 @@
     }
   },
   "frameMode": "separate",
-  "configVersion": 51,
+  "configVersion": 53,
   "barInsetPaddingSyncAll": false,
   "focusRingWidth": 1.5,
   "updaterIntervalSeconds": 0,
