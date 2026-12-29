@@ -91,3 +91,7 @@
     clean = "awk '/^[[:space:]]*\\[/ { skip = /^[[:space:]]*\\[(projects|hooks\\.state)[].]/ } skip { next } /^[[:space:]]*$/ { blank = blank $0 ORS; next } { printf \"%s%s\", blank, $0 ORS; blank = \"\" }'"
     smudge = cat
     required = true
+[filter "antigravity-settings"]
+    clean = "jq -eS 'select(type == \"object\") | with_entries(select(.key == \"model\" or .key == \"runningLightSpeed\")) | map_values(strings | select(contains(env.HOME) | not))'"
+    smudge = cat
+    required = true

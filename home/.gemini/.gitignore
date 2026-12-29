@@ -2,3 +2,6 @@
 /*
 !/.gitignore
 !/AGENTS.md
+!/antigravity-cli/
+/antigravity-cli/*
+!/antigravity-cli/settings.json
