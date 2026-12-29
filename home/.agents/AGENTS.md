@@ -2,7 +2,6 @@
 
 ## Communication
 
-* When the `caveman` plugin or skill is available, always use it
 * Always use `-` (dash) instead of `—` (em dash) in text output
 * Break down features into clear tasks before implementing
 
