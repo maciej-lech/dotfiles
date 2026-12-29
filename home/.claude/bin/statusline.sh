@@ -1,11 +1,8 @@
 #!/usr/bin/env bash
 # Custom Claude Code statusline.
-# Line: [caveman badge] Model · effort · <bar> NN% left · used/limit · $cost
-# Caveman badge preserved by delegating to the caveman wrapper.
+# Model · effort · <bar> NN% left · used/limit · $cost
 
 set -eu
-
-CONFIG_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 
 # Auto-compact window ("auto" in /config) is not in the status JSON; mirror it here.
 AUTO_COMPACT_WINDOW=400000
@@ -77,13 +74,8 @@ repeat() {
 }
 BAR_DISP="${GREY}$(repeat "$USED_CELLS" █)${DIM}$(repeat "$ZONE_CELLS" ▓)$(repeat "$PAST_CELLS" ░)${RESET}"
 
-# Caveman badge (preserved). Strip the plugin's own color, recolor grey.
-BADGE_RAW=$(bash "$CONFIG_DIR/bin/caveman-statusline.sh" 2>/dev/null || true)
-BADGE_RAW=$(printf '%s' "$BADGE_RAW" | sed 's/\x1b\[[0-9;]*m//g')
-
-# Left group: badge + model + effort. Right group: bar + stats, pushed to the edge.
-LEFT_DISP="${GREY}${BADGE_RAW:+$BADGE_RAW }${MODEL}${RESET}${EFFORT:+${SEP}${GREY}${EFFORT}${RESET}}"
-LEFT_PLAIN="${BADGE_RAW:+$BADGE_RAW }${MODEL}${EFFORT:+ · ${EFFORT}}"
+LEFT_DISP="${GREY}${MODEL}${RESET}${EFFORT:+${SEP}${GREY}${EFFORT}${RESET}}"
+LEFT_PLAIN="${MODEL}${EFFORT:+ · ${EFFORT}}"
 LEFT_LEN=${#LEFT_PLAIN}
 
 RIGHT_DISP="${BAR_DISP} ${GREY}${PCT_LEFT}% left${RESET}${SEP}${GREY}${USED_H}/${LIMIT_H}${RESET}${SEP}${GREY}\$${COST_H}${RESET}"
